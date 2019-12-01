@@ -110,7 +110,77 @@ Und schon sehen wir, dass wir eine Lösung bekommen haben, die wir schon von wei
 
 Nun haben wir also zwei Funktionen, die uns immer zum richtigen Ergebnis bringen, richtig? Nun, die Antwort hierauf ist nicht einfacher als das vorherige Kapitel, also schnall dich an und genieße den Erguß von wunderschöner Mathematik. (Wie ein ehemaliger Lehrer mal gesagt hat: "Mathe für Genießer".)
 
-Vielleicht mag es dir schon aufgefallen sein, aber es gabe bei den zwei Funktionen nur eine Lösung, die andere Funktion (g(x)) hatte nur eine leere Lösungsmenge zu bieten. Ich könnte jetzt sagen, das lag an dem Beispiel und bei einem anderen Beispiel würde es umgekehrt sein, oder beide würden ein Ergebnis haben, aber ist dem wirklich so? Ich habe mir jedenfalls mal die Zeit genommen und ein paar andere Beispiele angeguckt und kam zu einem interessanten Ergebnis. So viel sei gesagt, es gibt einen schönen mathematischen Beweis, der meine Ahnung untermauert. Vielleicht kannst du, bis ich hier weiterschreibe selbst eine Lösung oder Hypothese entwickeln.
+Vielleicht mag es dir schon aufgefallen sein, aber es gab bei den zwei Funktionen nur eine Lösung, die andere Funktion (g(x)) hatte nur eine leere Lösungsmenge zu bieten. Ich könnte jetzt sagen, das lag an dem Beispiel und bei einem anderen Beispiel würde es umgekehrt sein, oder beide würden ein Ergebnis haben, aber ist dem wirklich so? Ich habe mir jedenfalls mal die Zeit genommen und ein paar andere Beispiele angeguckt und kam zu einem interessanten Ergebnis. So viel sei gesagt, es gibt einen schönen mathematischen Beweis, der meine Ahnung untermauert.
+
+So setzte ich mich also eines Tages vor GeoGebra und habe ein paar Funktionen eingetipp:
+
+![GeoGebraDemo](https://user-images.githubusercontent.com/32594337/69913832-72372a80-143d-11ea-9b9b-45ecc51f1f84.gif)
+
+Also, was sehen wir hier? Zunächst einmal habe ich die Funktion f mit f(x) = x²+1 definert, damit wir eine Funktion haben, zu der wir den Abstand des Punktes P ermittelt haben möchten. Des Weiteren ist der Punkt P mit den Variablen a und b ausgestattet, sodass dieser mit den Schiebereglern immer frei bewegt werden kann. Die Funktion g kennen wir schon aus dem ersten Weg: g(x) = a²-2ax+x²+b²-2bf(x)+(f(x))²
+
+Meine Vermutung ist jetzt, dass die Funktion g(x) immer > 0 ist, egal, welchen Wert a und b haben, oder wie die Funktion f(x) definiert ist und wir diese Funktion somit nicht in unserer Gleichung brauchen, da sie das Produkt für d'(x) niemals auf 0 bringen kann.
+
+Was beim Bewegen des Punktes schnell auffällt ist, dass die Funktion g(x) nicht < 0 wird. In nur ganz bestimmten Situationen kann die Funktion = 0 werden, was in dem Filmchen oben recht deutlich wird. Nämlich, nur wenn der Punkt P auf der Funktion f(x) liegt, dann hat die Funktion g(x) einen Tiefpunkt auf 0. 
+
+Ich musste meine Vermutung somit leider ad acta legen, aber trotzdem bin ich da etwas auf der Spur. Dieses Beispiel zeigt nämlich, dass der Abstand des Punktes zur Funktion f(x) gleich 0 ist, der Punkt also auf der Funktion liegt, wenn die Funktion g(x) gleich 0 ist. In allen anderen Fällen ist die Funktion vermutlich > 0 und kann somit gestrichen werden.
+
+Wenn diese Vermutung stimmt, dann können wir mit der Funktion g(x) also feststellen, ob ein Punkt auf einer Funktion f liegt oder nicht, was uns unter Umständen eine Menge Rechenaufwand erspraren kann. Ist diese Bedingung nämlich wahr, dann müssen wir gar nicht mehr h(x) und d(x) berechnen, da wir ohnehin schon wissen, dass der Abstand 0 sein muss.
+
+Aber wie können wir beweisen, dass g(x), bis auf diese Spezialfälle immer > 0 ist? Nun, bei einer Normal Funktion müsste man nur gucken, ob der Tiefpunkt der Funktion > 0 ist und für welche Fälle der Tiefpunkt bei = 0 liegt. Zu unserem Glück kann man so etwas ähnliches auch mit Funktionsscharen machen.
+
+Der einfachheitshalber trenne ich die Funktion g(x) nochmal in zwei kleiner Funktionen, nämlich in die Summanden c(x) = a²-2ax+x² und e(x) = b²-2bf(x)+(f(x))². Dies können wir machen, da wir gucken wollen, ob die Summe immer psoitiv bleibt. Bleiben die beiden Summanden c(x) und e(x) immer positiv, dann muss auch die Summe der beiden immer positiv bleiben. Geht einer der beiden Summanden ins negative ist zwar nicht ausgeschlossen, dass die Summe immer positiv bleibt, aber dass bedürfte dann eines weiteren Beweises. Hoffen wir einfach mal, dass die einzelnen Summanden immer positiv bleiben und wir uns entsprechend keine Sorgen machen müssen.
+
+Fangen wir also an mit c(x). Um zu wissen, wo hier der Tiefpunkt liegt, müssen wir erst einmal die Funktion ableiten: c'(c) = -2a+2x.
+
+Um jetzt zu erfahren, wo der Tiefpunkt liegt, gleich 0 setzten: -2a+2x = 0.
+
+Nach a Umstellen <=> a = x
+
+Einsetzten in die Funktionsschar c(x):
+
+c(a) = x²-2x²+x² = 0
+
+Wie wir sehen ist der Tiefpunkt der Funktionsschar c(x) immer bei 0. Und das können wir auch bei GeoGebra sehen:
+
+![c(x)Demo](https://user-images.githubusercontent.com/32594337/69914286-c690d900-1442-11ea-827d-74ec62b95b76.gif)
+
+Wie wir hier deutlich sehen ist der Tiefpunkt der Funktion immer auf 0, genau wie wir es uns eben hergeleitet haben.
+
+Nun müssen wir nur noch beweisen, dass es sich hierbei auch wirklich immer um einen Tiefpunkt handelt, aber das können wir ganz schnell mit der zweiten Ableitung machen. c''(a) = 2 | 2 > 0 ==> Tiefpunkt. Da die zweite Ableitung > 0 ist, können wir mit Gewissheit sagen, dass wir immer eine Tiefpunkt haben.
+
+Fehlt nur noch der zweite Summand: e(x).
+
+Auch hier machen wir das selbe Spiel:
+
+Ableiten: e'(x) = 2f(x)*f'(x)-2bf'(x)
+
+Gleich 0 setzen: 2*f(x)*f'(x)-2*b*f'(x) = 0
+
+Nach b umstellen: b = f(x)
+
+Einsetzten in die Funktionsschar e(x):
+
+e(b) = (f(x))²-2(f(x))²+(f(x))² = 0
+
+Wie wir hier sehen können ist der Tiefpunkt der Schar e(x) auch immer bei 0. (Was nicht ganz stimmt, da muss ich noch nacharbeiten und recherchieren, wie das zustande kommt, was nämlich auffällt ist, dass wenn b kleiner wird, als die Funktion f(x), dann gibt es nur eine Tiefpunkt und der liegt nicht auf 0, ist aber positiv. Den mathematischen Beweis werde ich nachliefern, sobald ich ihn hergeleitet habe.)
+
+![e(x)Demo](https://user-images.githubusercontent.com/32594337/69915071-360ac680-144b-11ea-8759-3bf5269fc4d4.gif)
+
+(Die Tiefpunkte bewegen sich auf einer geraden Linie (der X-Achse), außer wenn b < f(x_min). Das heißt, dass die Tiefpunkte in dem Bereich b < f(x_min) anders beschrieben werden müssen, nur weiß ich leider zum aktuellen Zeitpunkt nicht wie. Wo ich mir aber eigentlich ziemlich sicher bin ist die Tatsache, dass auch in dem aktuelle unbekannten Bereich die Tiefpunkte der Funktion immer >= 0 bzw. vielleicht sogar > 0.)
+
+Auch hier können wir noch beiweisen, dass es sich immer um Tiefpunkte handelt:
+
+e''(x) = -2bf''(x) + 2*((f'(x))² + f(x) + f''(x)) <=> -2bf''(x) + 2f'(x)² + 2f(x)f''(x)
+
+Unseren Tiefpunktwert (b = f(x)) einsetzen:
+
+e''(b) = -2f(x)f''(x) + 2f'(x)² + 2f(x)f''(x) = 2f'(x)² > 0
+
+Egal, was das Ergebnis von f'(x) ist, es wird quadriert und somit positiv, der Faktor 2 spielt entsprechend auch keine Rolle. Somit ist bewiesen, dass die ermittelten Punkte immmer Tiefpunkte sind.
+
+
+Da wir nun wissen, dass der erste Summand nur an der Stelle = 0 ist, an der der Punkt seinen X-Wert hat und der zweite Summand nur an der Stelle = 0 ist, an dem die Funktion f(x) den selben Y-Wert hat, wie der Punkt P können wir folgern, dass nur dann die Funktion g(x) = 0 ist, wenn der Punkt P auf der Funktion liegt. In allen anderen Fällen addiert sich die Summe, sodass ein Wert > 0 entsteht, der für die Ableitung der Funktion d(x) nicht von Bedeutung ist. Entsprechend ist der Faktor g(x) vernachlässigbar und die für uns interessante Ableitungsfunktion d'(x) begrenzt sich auf **d'(x) = x-a+f(x)*f'(x)-bf'(x)**.
+
 
 ## Weg 2
 
