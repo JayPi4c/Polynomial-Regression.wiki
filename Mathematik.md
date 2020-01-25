@@ -184,4 +184,19 @@ Da wir nun wissen, dass der erste Summand nur an der Stelle = 0 ist, an der der 
 
 ## Weg 2
 
-Hier wird ein Weg beschrieben mit dem Quadrat des Abstands.
+Im ersten Weg wurde eine Variante beschrieben, die ich so in der Schule gelernt habe. Meines Erachtens ist diese Variante auch sehr gut nachvollziehbar und verdient es entsprechend auch im Lehrplan eingegliedert zu sein. Nichtsdestotrotz bin ich bei meinen Recherchen auch auf andere Varianten gestoßen. Unter anderem die, dass man die Funktion auch erst quadrieren kann, ehe man sie ableitet, was dann die Wurzel beim Ableiten erspart und die gesamten Berechnungen um einiges vereinfacht. Ein solcher Ansatz war mir schon vor den Recherchen bekannt (insbesondere aus dem Physik LK), es erschien mir aber immer verrückt, warum man grundlos einfach eine Funktion quadrieren sollte. Mathematisch ist es natürlich vollkommen legitim soetwas zu machen, aber diese Weitsicht, dass es in fünf weiteren Schritten wesentliche Vorteile mit sich bringt, wenn man die Funktion vorher noch etwas bearbeitet, dass wollte mir einfach nicht einleuchten.
+
+Dennoch habe ich diese Variante einmal ausprobiert und konnte voller erstaunen feststellen, dass es wirklich einen großen Vorteil hat, dies zu machen. Also: sehen wir's uns an!
+
+Die Funktion d a,b(x) = sqrt((x-a)²+(f(x)-b)²) gilt immernoch als gegeben.
+
+quadrieren wir diese, so erhalten wir:
+
+d² = (x-a)²+(f(x)-b)²
+
+An dieser Stelle sei noch einmal betont, dass durch ein quadrieren der Funktion sich die Eigenschafte, also wo sich die Extremstellen, Sattelpunkt, Nullstellen und so weiter befinden, nicht verschieben, was bedeutet, dass wir ohne Probleme unser Minimum auch mit der quadrierten Funktion suchen können.
+
+Leiten wir die neue Funktion nun ab, so erhalten wir d'(x) = 2(x-a)+2(f(x)-b)*f'(x)
+und das vereinfacht ergibt dann: d'(x) = x-a+f(x)*f'(x)-bf'(x)
+
+Wie wir sehen kommen wir auf genau das selbe Ergebnis, welches wir auch schon im Unterkapitel _Erweiterung des Horizonts_ erhalten haben, nur diesmal ohne Probleme mit dem Beweis, dass wir den einen Teil nicht brauchen und ohne einen langen und komplizierten Weg. 
