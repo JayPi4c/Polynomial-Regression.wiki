@@ -4,6 +4,8 @@ Wie man sich schon vorstellen kann, steckt eine mathematische Erarbeitung hinter
 Hierbei war es nur meine Aufgabe, die bereits entwickelte Mathematik in Code umzuwandeln. Was ich bis dato noch nicht gefunden hatte, war eine Möglichkeit, zu berechnen, ob eine durch die Regression gefundene Funktion auch zu den Punkten passt. Wie in diesem [Issue](https://github.com/JayPi4c/Polynomial-Regression/issues/1) erklärt, zeigt das folgende Bild eine Lösung hierfür:
 ![whiteBoard](https://user-images.githubusercontent.com/32594337/50588814-0db5c900-0e84-11e9-99f2-589966eeab95.jpg)
 
+Das Bild zeigt meine Formel, mit der ich den kürzesten Abstand eines Punktes zu einer beliebigen Polynom-Funktion f bestimmen kann. Die Parameter der Funktion d stehen hierbei für die Koordinaten des Punktes.
+
 Aber was passiert hier eigentlich genau? Und gibt es nicht vielleicht einen besseren Weg dies zu erreichen?
 
 ## Weg 1
