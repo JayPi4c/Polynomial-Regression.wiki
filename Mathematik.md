@@ -92,7 +92,7 @@ Wir sehen, dass die Ableitung ein Produkt ist. Nun wissen wir, dass bei einem Pr
 Da wir in diesem Teil auch nur nach Nullstellen suchen, können wir den Faktor <img src="http://latex.codecogs.com/svg.latex?\frac{1}{2}" border="0"/> weglassen, da er konstant ist. Für die Leute, die sich der Zahl mathematisch entledigen wollen, einfach mal 2 rechnen. Danach sieht dieser Teil dann wie folgt aus:
 
 <img src="http://latex.codecogs.com/svg.latex?g_{a,b}(x)=\frac{1}{2}(a^2-2ax+x^2+b^2-2bf(x)+f(x)^2)^\frac{-1}{2}=0" border="0"/>
-
+<br>
 <img src="http://latex.codecogs.com/svg.latex?\Leftrightarrow g_{a,b}(x)=(a^2-2ax+x^2+b^2-2bf(x)+f(x)^2)^\frac{-1}{2}=0" border="0"/>
 
 Das können wir nun noch weiter umformen:
@@ -130,16 +130,19 @@ und
 
 Setzen wir die Werte in die Funktionen ein:
 <br>(I)
-
+<br>
 <img src="http://latex.codecogs.com/svg.latex?g_{a,b}(x)=\frac{1}{\sqrt{a^2-2ax+x^2+b^2-2bf(x)+f(x)^2}}" border="0"/>
+<br>
 <img src="http://latex.codecogs.com/svg.latex?\Rightarrow g_{1,1}(x)=\frac{1}{\sqrt{1^2-2*1*x+x^2+1^2-2*1*(x+1)+(x+1)^2}}=0" border="0"/>
+<br>
 <img src="http://latex.codecogs.com/svg.latex?\Leftrightarrow g_{1,1}(x)=\frac{1}{\sqrt{1-2x+x^2+1-2x-2+x^2+2x+1}}=0" border="0"/>
+<br>
 <img src="http://latex.codecogs.com/svg.latex?\Leftrightarrow g_{1,1}(x)=\frac{1}{\sqrt{1-2x+2x^2}}=0 | *\sqrt{1-2x+2x^2}" border="0"/>
 <br>
 <img src="http://latex.codecogs.com/svg.latex?\Leftrightarrow g_{1,1}(x)=1=0" border="0"/>
-
+<br>
 (II)
-
+<br>
 <img src="http://latex.codecogs.com/svg.latex?h_{a,b}(x)=-a+x-(b-f(x))*f'(x)" border="0"/>
 <br>
 <img src="http://latex.codecogs.com/svg.latex?\Rightarrow h_{1,1}(x)=-1+x-(1-(x+1))*1=0" border="0"/>
@@ -160,13 +163,13 @@ Der Unterschied zu vorher ist, das wir jeden Punkt und jeden Polynom einsetzen k
 
 ### Erweiterung des Horizonts
 
-Nun haben wir also zwei Funktionen, die uns immer zum richtigen Ergebnis bringen, richtig? Nun, die Antwort hierauf ist nicht einfacher als das vorherige Kapitel, also schnall dich an und genieße den Erguß von wunderschöner Mathematik. (Wie ein ehemaliger Lehrer mal gesagt hat: "Mathe für Genießer".)
+Nun haben wir also zwei Funktionen, die uns immer zum richtigen Ergebnis bringen, richtig? Nun, die Antwort hierauf ist tatsächlich einfacher als ich es erst gedacht habe. Nichtsdestotrotz passiert hier wunderschöne Mathematik. (Wie ein ehemaliger Lehrer mal gesagt hat: "Mathe für Genießer".)
 
-Vielleicht mag es dir schon aufgefallen sein, aber es gab bei den zwei Funktionen nur eine Lösung, die andere Funktion <img src="http://latex.codecogs.com/svg.latex?(g(x))" border="0"/> hatte nur eine falsche Aussage zu bieten. Ich könnte jetzt sagen, das lag an dem Beispiel und bei einem anderen Beispiel würde es umgekehrt sein, oder beide würden ein Ergebnis haben, aber ist dem wirklich so? Ich habe mir jedenfalls mal die Zeit genommen und ein paar andere Beispiele angeguckt und kam zu einem interessanten Ergebnis.
+Vielleicht mag es dir schon aufgefallen sein, aber es gab bei den zwei Funktionen nur eine Lösung, die andere Funktion, <img src="http://latex.codecogs.com/svg.latex?g(x)" border="0"/>, hatte nur eine falsche Aussage zu bieten. Ich könnte jetzt sagen, das lag an dem Beispiel und bei einem anderen Beispiel würde es umgekehrt sein, oder beide würden ein Ergebnis haben, aber ist dem wirklich so? Ich habe mir jedenfalls mal die Zeit genommen und ein paar andere Beispiele angeguckt und kam zu einem interessanten Ergebnis.
 
 Schon in [Weg 1](#weg-1) habe ich erklärt, dass wir in einem Produkt nur einen Faktor brauchen, der 0 sein muss, um das Produkt auf Null zu bekommen. Da wir jetzt ja schon an einem Beispiel gesehen haben, dass die Funktion <img src="http://latex.codecogs.com/svg.latex?g(x)" border="0"/> nicht immer eine Lösung liefert, stellt sich mir die Frage, ob sie das überhaupt kann. Genauer gesagt habe ich mich gefragt, ob die Funktion <img src="http://latex.codecogs.com/svg.latex?g(x)" border="0"/> überhaupt 0 werden kann, oder ob sie immer <img src="http://latex.codecogs.com/svg.latex?\neq 0" border="0"/> ist und entsprechend bei unseren Berechnungen vernachlässigt werden kann.
 
-Und in der Tat kann man das relativ leicht beweisen: Da es sich bei der Funktion um einen Bruch handelt, der nur im Nenner Variablen hat, haben wir auf eine gewisse Weise die Funktion <img src="http://latex.codecogs.com/svg.latex?y=\frac{1}{x}" border="0"/> definiert und diese Funktion kann nicht 0 werden, sie nähert sich nur asymptotisch an die Y-Achse an, wird sie aber niemals erreichen egal, was <img src="http://latex.codecogs.com/svg.latex?a" border="0"/>, <img src="http://latex.codecogs.com/svg.latex?b" border="0"/> oder <img src="http://latex.codecogs.com/svg.latex?x" border="0"/> für Werte haben. Daraus können wir folgern, dass der Faktor immer <img src="http://latex.codecogs.com/svg.latex?"\neq 0 border="0"/> ist und wir ihn in den Berechnungen der Nullstelle vernachlässigen können. Unsere Funktion zur Ermittlung der Extrempunkte, an denen die Ableitungsfunktion also <img src="http://latex.codecogs.com/svg.latex?=0" border="0"/> ist beschränkt sich also auf:
+Und in der Tat kann man das relativ leicht beweisen: Da es sich bei der Funktion um einen Bruch handelt, der nur im Nenner Variablen hat, haben wir auf eine gewisse Weise die Funktion<br><img src="http://latex.codecogs.com/svg.latex?y=\frac{1}{x}" border="0"/><br> definiert und diese Funktion kann nicht 0 werden, sie nähert sich nur asymptotisch an die Y-Achse an, wird sie aber niemals erreichen egal, was <img src="http://latex.codecogs.com/svg.latex?a" border="0"/>, <img src="http://latex.codecogs.com/svg.latex?b" border="0"/> oder <img src="http://latex.codecogs.com/svg.latex?x" border="0"/> für Werte haben. Daraus können wir folgern, dass der Faktor immer <img src="http://latex.codecogs.com/svg.latex?\neq 0" border="0"/> ist und wir ihn in den Berechnungen der Nullstelle vernachlässigen können. Unsere Funktion zur Ermittlung der Extrempunkte, an denen die Ableitungsfunktion also <img src="http://latex.codecogs.com/svg.latex?=0" border="0"/> ist beschränkt sich also auf:
 
 <img src="http://latex.codecogs.com/svg.latex?d'_{a,b}(x)=h_{a,b}(x)=-a+x-(b-f(x))*f'(x)" border="0"/>
 
@@ -181,16 +184,16 @@ Die Funktion<br>
 <img src="http://latex.codecogs.com/svg.latex?d_{a,b}(x)=\sqrt{(a-x)^2+(b-f(x))^2}" border="0"/><br>
 gilt immer noch als gegeben.
 
-Quadrieren wir diese, so erhalten wir die Funktion:
+Quadrieren wir diese, so erhalten wir die Funktion:<br>
 <img src="http://latex.codecogs.com/svg.latex?d_{a,b}(x)^2=(a-x)^2+(b-f(x))^2" border="0"/><br>
 An dieser Stelle sei noch einmal betont, dass durch ein quadrieren der Funktion sich die Eigenschaften, also wo sich die Extremstellen, Sattelpunkt, Nullstellen und so weiter befinden, nicht verschieben, was bedeutet, dass wir ohne Probleme unser Minimum auch mit der quadrierten Funktion suchen können.
 
-Leiten wir die neue Funktion nun ab, so erhalten wir
+Leiten wir die neue Funktion nun ab, so erhalten wir<br>
 <img src="http://latex.codecogs.com/svg.latex?d'_{a,b}(x)^2=2(a-x)+2(b-f(x))*f'(x)" border="0"/><br>
 und das vereinfacht ergibt dann:<br>
 <img src="http://latex.codecogs.com/svg.latex?d'_{a,b}(x)^2=x-a+f(x)*f'(x)-bf'(x)" border="0"/><br>
 Und von hier ist es dann auch nicht mehr weit zu der uns bekannten Funktion:
-
+<br>
 <img src="http://latex.codecogs.com/svg.latex?h_{a,b}(x)=a-x-(b-f(x))*f'(x)" border="0"/>.
 
 Wie wir sehen kommen wir auf genau das selbe Ergebnis, welches wir auch schon im Unterkapitel _Erweiterung des Horizonts_ erhalten haben, nur diesmal ohne Probleme mit dem Beweis, dass wir den einen Teil nicht brauchen und ohne einen langen und komplizierten Weg.
