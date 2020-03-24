@@ -26,7 +26,9 @@ Auch hier ist der Abstand 1. Was machen wir nun aber, wenn wir keine waagerechte
 
 Bevor wir anfangen können zu rechnen müssen wir erst die Funktion etwas umschreiben: 
 
-<img src="http://latex.codecogs.com/svg.latex?c(x)=x+1=y\Leftrightarrow x=y-1=c(y)" border="0"/>
+<img src="http://latex.codecogs.com/svg.latex?c(x)=x+1=y" border="0"/>
+<br>
+<img src="http://latex.codecogs.com/svg.latex?\Leftrightarrow x=y-1=c(y)" border="0"/>
 
 Nun können wir einsetzten: 
 
@@ -50,9 +52,11 @@ Um das nun in den Satz des Pythagoras einsetzen zu können, müssen wir diesen e
 
 Nun können wir unsere Längen der Strecken einsetzen und erhalten endlich die richtige Entfernung des Punktes zur Funktion f:
 
-<img src="http://latex.codecogs.com/svg.latex?\sqrt{a^2+b^2}=c\Leftrightarrow\sqrt{(y_f-y_p)^2+(x_f-x_p)^2}=c" border="0"/>
-
-<img src="http://latex.codecogs.com/svg.latex?\sqrt{(1.5-1)^2+(0.5-1)^2}=\sqrt{0.25+0.25}\approx 0.7071=c" border="0"/>
+<img src="http://latex.codecogs.com/svg.latex?\sqrt{a^2+b^2}=c" border="0"/>
+<br>
+<img src="http://latex.codecogs.com/svg.latex?\Rightarrow\sqrt{(y_f-y_p)^2+(x_f-x_p)^2}=c" border="0"/>
+<br>
+<img src="http://latex.codecogs.com/svg.latex?\Rightarrow\sqrt{(1.5-1)^2+(0.5-1)^2}=\sqrt{0.25+0.25}=c\approx 0.7071" border="0"/>
 
 Doch jetzt kommt das große ABER. Woher wussten wir, was wir einsetzen mussten? Die Koordinaten vom Punkt sind uns bekannt, die stehen fest, aber wer hat uns verraten, was wir für <img src="http://latex.codecogs.com/svg.latex?x_f" border="0"/> und <img src="http://latex.codecogs.com/svg.latex?y_f" border="0"/> nehmen mussten? Zunächst einmal sei an dieser Stelle darauf hingewiesen, dass <img src="http://latex.codecogs.com/svg.latex?y_f=f(x_f)" border="0"/>, was bedeutet, dass uns nur <img src="http://latex.codecogs.com/svg.latex?x_f" border="0"/> bekannt sein muss. Aber auch hier stellt sich die Frage, wie ich nun auf 0.5 und nicht 0.6 oder <img src="http://latex.codecogs.com/svg.latex?\pi" border="0"/> oder Drölfzig gekommen bin. Nun, die Sache ist die. Bei einer so "vorhersehbaren" Funktion kann man sehr leicht erkennen, welch Werte man einsetzen muss, um die richtige Antwort zu erhalten. Das funktioniert aber nicht immer und der Computer hat nicht so ein Bauchgefühl, das ihm verrät, welche Zahlen er benutzen muss. Da müssen wir nachhelfen, aber wir haben schon den Grundstein gelegt, um ihm dabei zu helfen. Und jetzt beginnt das Abenteuer.
 Wir wollen die Funktion so generisch wie möglich halten, d.h. wir wollen sie in so vielen Situationen benutzen können, wie nur möglich, weshalb wir die Funktion möglichst allgemein formulieren wollen. Also, definieren wie eine Funktion:
@@ -82,16 +86,16 @@ Nun noch die binomischen Formeln auflösen:
 
 Und jetzt ganz in Ruhe mit Kettenregel und Produktregel nach allen Regeln der Kunst die Funktion ableiten. Und bloß keine falsche Scheu vor den Parametern der Schar:
 
-<img src="http://latex.codecogs.com/svg.latex?d'_{a,b}(x)=\frac{1}{2}(a^2-2ax+x^2+b^2-2bf(x)+f(x)^2)^\frac{-1}{2}*" border="0"/>
+<img src="http://latex.codecogs.com/svg.latex?d'_{a,b}(x)=\frac{1}{2}\left(a^2-2ax+x^2+b^2-2bf(x)+f(x)^2\right)^\frac{-1}{2}*" border="0"/>
 <img src="http://latex.codecogs.com/svg.latex?(-2a+2x-2bf'(x)+2f(x)f'(x))" border="0"/>
 
 Wir sehen, dass die Ableitung ein Produkt ist. Nun wissen wir, dass bei einem Produkt nur ein Faktor gleich 0 sein muss, damit das Endergebnis auch = 0 ist. Also mache wir uns das Leben etwas einfacher und teilen diese Funktion in zwei Funktionen auf und suchen für diese jeweils die Nullstelle.
 
-<img src="http://latex.codecogs.com/svg.latex?g_{a,b}(x)=\frac{1}{2}(a^2-2ax+x^2+b^2-2bf(x)+f(x)^2)^\frac{-1}{2}" border="0"/>
+<img src="http://latex.codecogs.com/svg.latex?g_{a,b}(x)=\frac{1}{2}\left(a^2-2ax+x^2+b^2-2bf(x)+f(x)^2\right)^\frac{-1}{2}" border="0"/>
 
 Da wir in diesem Teil auch nur nach Nullstellen suchen, können wir den Faktor <img src="http://latex.codecogs.com/svg.latex?\frac{1}{2}" border="0"/> weglassen, da er konstant ist. Für die Leute, die sich der Zahl mathematisch entledigen wollen, einfach mal 2 rechnen. Danach sieht dieser Teil dann wie folgt aus:
 
-<img src="http://latex.codecogs.com/svg.latex?g_{a,b}(x)=\frac{1}{2}(a^2-2ax+x^2+b^2-2bf(x)+f(x)^2)^\frac{-1}{2}=0" border="0"/>
+<img src="http://latex.codecogs.com/svg.latex?g_{a,b}(x)=\frac{1}{2}\left(a^2-2ax+x^2+b^2-2bf(x)+f(x)^2\right)^\frac{-1}{2}=0" border="0"/>
 <br>
 <img src="http://latex.codecogs.com/svg.latex?\Leftrightarrow g_{a,b}(x)=(a^2-2ax+x^2+b^2-2bf(x)+f(x)^2)^\frac{-1}{2}=0" border="0"/>
 
@@ -157,7 +161,7 @@ Setzen wir die Werte in die Funktionen ein:
 
 
 Und schon sehen wir, dass wir eine Lösung bekommen haben, die wir schon von weiter oben kennen. Nämlich: die kürzeste Distanz von unserem Punkt zu der Funktion geht von <img src="http://latex.codecogs.com/svg.latex?x_p=1" border="0"/> zu <img src="http://latex.codecogs.com/svg.latex?x_f=0.5" border="0"/> und <img src="http://latex.codecogs.com/svg.latex?y_p=1" border="0"/> zu <img src="http://latex.codecogs.com/svg.latex?y_f =c(x_f=0.5)=1.5" border="0"/>. Setzen wir diese Punkte, bzw. Koordinaten nun in die Funktion <img src="http://latex.codecogs.com/svg.latex?d" border="0"/> ein, so erhalten wir: <br>
-<img src="http://latex.codecogs.com/svg.latex?d_{1,1}(\frac{1}{2})=\sqrt{(1-\frac{1}{2})^2+(1-c(\frac{1}{2}))^2}\approx 0.7071" border="0"/>
+<img src="http://latex.codecogs.com/svg.latex?d_{1,1}\left(\frac{1}{2}\right)=\sqrt{\left(1-\frac{1}{2}\right)^2+\left(1-c\left(\frac{1}{2}\right)\right)^2}\approx 0.7071" border="0"/>
 <br>
 Der Unterschied zu vorher ist, das wir jeden Punkt und jeden Polynom einsetzen können und mit Sicherheit die kürzeste Distanz finden werden, da wir die Koordinaten mathematisch berechnen.
 
@@ -194,6 +198,6 @@ und das vereinfacht ergibt dann:<br>
 <img src="http://latex.codecogs.com/svg.latex?d'_{a,b}(x)^2=x-a+f(x)*f'(x)-bf'(x)" border="0"/><br>
 Und von hier ist es dann auch nicht mehr weit zu der uns bekannten Funktion:
 <br>
-<img src="http://latex.codecogs.com/svg.latex?h_{a,b}(x)=a-x-(b-f(x))*f'(x)" border="0"/>.
+<img src="http://latex.codecogs.com/svg.latex?h_{a,b}(x)=-a+x-(b-f(x))*f'(x)" border="0"/>.
 
 Wie wir sehen kommen wir auf genau das selbe Ergebnis, welches wir auch schon im Unterkapitel _Erweiterung des Horizonts_ erhalten haben, nur diesmal ohne Probleme mit dem Beweis, dass wir den einen Teil nicht brauchen und ohne einen langen und komplizierten Weg.
